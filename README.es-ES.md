@@ -1,5 +1,3 @@
-
-
 # Plantilla de Inicio para Fastify con TypeScript
 
 > **Nota:** Este proyecto ha sido reescrito por completo. Puedes encontrar la implementación anterior en la rama [legacy-version](https://github.com/afrittella/fastify-typescript-starter/tree/legacy-version).
@@ -20,6 +18,7 @@ Una base minimalista para APIs construida con tecnologías web modernas:
 5. Abre tu navegador en `https://localhost:[PORT]` (el valor de PORT proviene de tu configuración `.env.local`)
 
 ## Pruebas
+
 1. Copia .env.example a .env.test
 2. Ejecuta las pruebas: `pnpm test`
 
@@ -34,6 +33,7 @@ Una base minimalista para APIs construida con tecnologías web modernas:
 ## Hoja de Ruta
 
 Las mejoras planificadas incluyen:
+
 - Soporte para contenedorización con Docker
 - Middleware de solicitud/respuesta mejorado
 - Características adicionales basadas en los comentarios de la comunidad

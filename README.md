@@ -18,6 +18,7 @@ A minimalist API foundation built with modern web technologies:
 5. Open your browser to `https://localhost:[PORT]` (PORT value comes from your .env.local configuration)
 
 ## Testing
+
 1. Copy .env.example to .env.test
 2. Run tests: `pnpm test`
 
@@ -32,6 +33,7 @@ A minimalist API foundation built with modern web technologies:
 ## Roadmap
 
 Planned enhancements include:
+
 - Docker containerization support
 - Enhanced request/response middleware
 - Additional features based on community feedback
