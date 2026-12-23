@@ -223,14 +223,14 @@ importers:
         version: 10.4.0
       typebox:
         specifier: ^1.4.8
-        version: 1.4.10
+        version: 1.4.12
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.10
         version: 2.6.10
       '@fastify/type-provider-typebox':
         specifier: ^6.3.0
-        version: 6.3.1(ajv-formats@3.0.1)(typebox@1.4.10)
+        version: 6.3.1(ajv-formats@3.0.1)(typebox@1.4.12)
       '@types/jest':
         specifier: ^30.0.0
         version: 30.0.0
@@ -1460,8 +1460,8 @@ packages:
     engines: {node: '>=18.0.0'}
     hasBin: true
 
-  typebox@1.4.10:
-    resolution: {integrity: sha512-J4vXsQP+0BgbTD/VXngh2nNvCYDoOUmxX86q3f3CMXDns2O5P5HNezEspzwH3pBztHDy6rFQb6X6FqoXsZocqA==}
+  typebox@1.4.12:
+    resolution: {integrity: sha512-zHVc+dPJxfHkGwU5A04vR4cVxp2VYfsKGoio2ULDfQqj3/gFqk+ywQC2LGwF9r3IRdjxdb8irqf5KT2p3vOcWA==}
 
   typescript@7.1.2:
     resolution: {integrity: sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==}
@@ -1690,10 +1690,10 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@fastify/type-provider-typebox@6.3.1(ajv-formats@3.0.1)(typebox@1.4.10)':
+  '@fastify/type-provider-typebox@6.3.1(ajv-formats@3.0.1)(typebox@1.4.12)':
     dependencies:
       ajv-formats: 3.0.1
-      typebox: 1.4.10
+      typebox: 1.4.12
 
   '@fastify/under-pressure@9.2.2':
     dependencies:
@@ -2520,7 +2520,7 @@ snapshots:
     optionalDependencies:
       fsevents: 2.3.3
 
-  typebox@1.4.10: {}
+  typebox@1.4.12: {}
 
   typescript@7.1.2:
     optionalDependencies:
